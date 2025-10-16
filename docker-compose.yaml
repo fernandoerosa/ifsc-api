@@ -1,0 +1,17 @@
+services:
+  ifsc-api:
+    build: .
+    container_name: ifsc-api
+    ports:
+      - "9000:9000"
+      - "9229:9229"
+    environment:
+      - MONGO_URI=mongodb://ifsc:ifsc-pwd@ifsc-mongodb
+    networks:
+      - ifsc-network
+    volumes:
+      - .:/app
+
+networks:
+  ifsc-network:
+    external: true

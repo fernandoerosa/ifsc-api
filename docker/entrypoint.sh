@@ -1,0 +1,1 @@
+deno run -A  --inspect=0.0.0.0:9229 --watch --allow-net --allow-env --allow-read --allow-sys --allow-write --allow-run main.ts

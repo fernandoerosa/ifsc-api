@@ -1,0 +1,18 @@
+services:
+  ifsc-mongodb:
+    image: mongo:8.0.9
+    restart: always
+    volumes:
+      - mongodb_data:/data/db
+    environment:
+      MONGO_INITDB_ROOT_USERNAME: ifsc
+      MONGO_INITDB_ROOT_PASSWORD: ifsc-pwd
+    networks:
+      - ifsc-network
+
+volumes:
+  mongodb_data:
+
+networks:
+  ifsc-network:
+    external: true
