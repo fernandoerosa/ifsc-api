@@ -1,0 +1,7 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: api-ifsc-configmap
+  namespace: ifsc
+data:
+  MONGO_URI: 'mongodb://localhost:27017/api'
